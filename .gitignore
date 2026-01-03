@@ -1,0 +1,39 @@
+# IDE和编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+
+# 依赖目录 (后续添加)
+node_modules/
+target/
+build/
+dist/
+
+# 环境配置文件 (后续添加)
+.env
+.env.local
+.env.production
+application-local.properties
+
+# 数据库文件 (后续添加)
+*.db
+*.sqlite
+
+# 编译输出 (后续添加)
+*.class
+*.jar
+*.war
